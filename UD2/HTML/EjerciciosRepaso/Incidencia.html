@@ -1,0 +1,42 @@
+<!Doctype htmlZ>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <title>Formulario de incidencias</title>
+
+</head>
+<body>
+    <form method="get" autocomplete="on" action="servicio.php">
+        <fieldset>
+            <legend>Datos del usuario</legend>
+            <label for="usuraio">Usuario</label>
+            <input type="text" id="usuario" placeholder="nombre" name="usuraio">
+            <br>
+            <input type="radio" id="alumno" name="rango" value="alumno">
+            <label for="alumno">Alumno</label>
+            <br>
+            <input type="radio" id="profesor" name="rango" value="profesor">
+            <label for="profesor">Profesor</label>
+        </fieldset>
+        <fieldset>
+            <legend>Información de la incidencia</legend>
+            <label for="info">Información de la incidencia </label>
+            <br>
+            <textarea name="info" id="info" placeholder="Información" required cols="90" rows="6"></textarea>
+        </fieldset>
+        <fieldset>
+            <LEgend>nuevo</LEgend>
+            <label for="selección">selección</label>
+            <select required id="selección" name="selección">
+                <option value="1">1</option>
+                <option value="2">2</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <button type="submit">Enviar</button>
+            <input type="submit" value="Guardar datos" />
+        </fieldset>
+    </form>
+</body>
+</html>
+
