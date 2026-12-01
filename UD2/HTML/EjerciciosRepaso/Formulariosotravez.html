@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario</title>
+</head>
+<body>
+    <form action="servicio.php" method="get">
+        <fieldset>
+            <legend>Esta area es para escribir</legend>
+            <label for="usuario">Usuario</label>
+            <input type="text" usuario" name="usuario" placeholder="nombre y apellido" required pattern="[A-Z a-z]{5}">
+            <br>
+            <label>Area de escritura</label>
+            <br>
+            <textarea required cols="20" rows="5" placeholder="Escriba aquí lo que quiera"></textarea>
+        </fieldset>
+        <fieldset>
+            <label for="selección">Selecciona una</label>
+            <select id="selección" name="selección" required >
+                <option value="1">----</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <button type="submit" value="Eviar">Enviar</button>
+            <button type="reset" > Limpiar</button>
+        
+        </fieldset>
+    </form>
+</body>
