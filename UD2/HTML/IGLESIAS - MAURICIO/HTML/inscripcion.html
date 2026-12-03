@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>TECHLAB 2026</title>
+    <img src="../IMG/banner.png" width="800">
+    <link href="respuesta.php">
+</head>
+
+
+<body>
+    <nav>
+        <ol>
+            <li><a href="index.html">Índice</a></li>
+            <li><a href="programacion.html">Programación</a></li>
+            <li><a href="inscripcion.html">Inscripción</a></li>
+
+
+        </ol>
+    </nav>
+    <form method="get" action="servicio.php">
+        <fieldset>
+            <legend>Datos personales</legend>
+            <label >Correo electrónico</label>
+            <input  pattern="[a-z]" type="email" placeholder="email"><br>
+            <label for="numero">Teléfono</label>
+            <input id=numero name=numero type="tel" pattern="[0-9]{0,9}"  placeholder="teléfono" value=""><br>
+            <label>Contraseña</label><input type="password" pattern="{8-9}" placeholder="Contraseña">
+        </fieldset>
+        <fieldset>
+            <legend>Información Academica</legend>
+            <label> Ciclo formativo</label><select>
+                <option>Ciclo medio</option>
+                <option>Ciclo superior</option></label>
+            </select><select>
+                <option>SMR</option>
+                <option>ASIR</option>
+                <option>DAM</option>
+            </select><br>
+            <label> Curso</label><select>
+                <option>1</option>
+                <option>2</option>
+            </select></range>
+        </fieldset>
+        <fieldset>
+            <legend>Selección de actividades</legend>
+            <label>
+                Modalidad asistencia
+            </label>
+            <input type="radio"> Presencial </input><input type="radio">Online</input>
+            <br>
+            <label>
+                Actividades de interés
+            </label>
+            <input type="checkbox">Virtualizacion
+            <input type="checkbox"> Desarrollo de aplicaciones moviles
+        </fieldset>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+    </form>
+    <footer>
+        <p>Javier Iglesias Salvador & Rubén Darío Mauricio Fernández</p>
+        <p>ASIR 1</p>
+        <p>correoficticio@ficticio.pt</p><img src="../IMG/copyright.png" width="300">
+
+    </footer>
+
+</body>
+
+
+
+</html>
